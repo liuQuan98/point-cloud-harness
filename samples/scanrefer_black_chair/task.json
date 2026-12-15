@@ -1,0 +1,15 @@
+{
+ "task_id": "bench-refer-1547292e8583",
+ "scene_ref": {
+  "adapter": "scannet_neutral",
+  "scene_id": "scene-1b0ce592a7",
+  "load_opts": {}
+ },
+ "prompt": "Find every object that the description refers to: it may be zero, one or several objects.\nGround every point of the described object (all of them if several) in answer.final with role \"target\"; ground nothing if no object matches.\nGive a short answer text (e.g. the object's name); only the grounding is scored.\n\nDescription: the chair is black and is near a wall. the chair has three to the left of it.\nAnswer:",
+ "answer_kind": "refer",
+ "template_id": "refer",
+ "given_object": null,
+ "ego_pose": null,
+ "choices": null,
+ "max_requests": 10
+}

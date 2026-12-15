@@ -1,0 +1,14 @@
+{
+ "format": "pch-sample/1",
+ "name": "absspatialqa_bookshelf_centre",
+ "description": "Spatial QA with coordinates: find the bookshelf, measure its box and pick the closest coordinate option.",
+ "benchmark": "absspatialqa",
+ "item_id": "val-scene0064-59",
+ "scene": {
+  "dataset": "ScanNet v2",
+  "scan": "scene0064_00",
+  "scene_id": "scannet_neutral:scene-e599a5e50c",
+  "data_docs": "docs/DATA.md#scannet"
+ },
+ "notes": "Recorded episode. Run, task and scene identifiers were renamed for the release; the observations, images and model replies are as recorded. No scan data is included: the scene is loaded from your own ScanNet copy."
+}

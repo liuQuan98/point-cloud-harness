@@ -1,0 +1,22 @@
+{
+ "format": "pch-expected/1",
+ "benchmark": "scanrefer",
+ "item_id": "scene0088_00|8|2",
+ "note": "Reference answer for people (GUI verdict, docs); never given to the agent.",
+ "question": "the chair is black and is near a wall. the chair has three to the left of it.",
+ "model_answer": "The black chair at the right end of the row of four near the wall.",
+ "reference_object_ids": [
+  8
+ ],
+ "reference_object_name": "chair",
+ "iou": 0.737,
+ "verdict": {
+  "metric": "Acc@0.25 / Acc@0.5",
+  "value": [
+   1.0,
+   1.0
+  ],
+  "correct": true
+ },
+ "verdict_text": "Correct under Acc@0.25 (also under Acc@0.5): box IoU 0.74 with the referred object."
+}

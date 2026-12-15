@@ -1,0 +1,27 @@
+{
+  "name": "action_invalid_stale_observation",
+  "kind": "action",
+  "description": "Answers o:2 while the latest observation is o:5 (agent mode).",
+  "source": "observation staleness (STALE_OBSERVATION; configurable to a warning in manual mode)",
+  "raw": "{\"protocol\":\"pch/1\",\"action_id\":\"a:6\",\"observation_id\":\"o:2\",\"tool\":\"select.pick\",\"args\":{\"render_id\":\"r:3\",\"pixel\":[318,241]}}",
+  "context": {
+    "track": "T0",
+    "edit": false,
+    "scene_rev": 0,
+    "latest_observation": "o:5",
+    "renders": {
+      "r:3": {
+        "scene_rev": 0,
+        "marks": {}
+      }
+    },
+    "proposal_sets": {},
+    "handles": [],
+    "previews": {}
+  },
+  "expect": {
+    "ok": false,
+    "stage": "resolve",
+    "error_code": "STALE_OBSERVATION"
+  }
+}

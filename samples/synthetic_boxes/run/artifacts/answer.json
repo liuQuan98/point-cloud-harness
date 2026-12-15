@@ -1,0 +1,33 @@
+{
+  "abstain": false,
+  "action_id": "a:5",
+  "answer": "The green box (0.8 m tall).",
+  "confidence": 0.9,
+  "grounding": [
+    {
+      "box": {
+        "max": [
+          3.3973931830639454,
+          1.224024764563465,
+          0.8
+        ],
+        "min": [
+          2.686774937442978,
+          0.7482660019320303,
+          0.0
+        ]
+      },
+      "handle": "sel:1",
+      "n_active": 1504,
+      "n_total": 1504,
+      "point_ids": "artifacts/grounding_target_1.npy",
+      "role": "target",
+      "source": "ps:1/c:3"
+    }
+  ],
+  "limitations": "Scripted mock replies; nothing was decided by a model.",
+  "membership_rev": 1,
+  "run_id": "run",
+  "scene_id": "synthetic:boxes3",
+  "scene_rev": 0
+}

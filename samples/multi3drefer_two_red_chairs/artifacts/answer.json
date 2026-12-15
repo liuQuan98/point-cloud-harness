@@ -1,0 +1,53 @@
+{
+  "abstain": false,
+  "action_id": "a:7",
+  "answer": "Two small square red chairs beside the blue couch.",
+  "confidence": 0.88,
+  "grounding": [
+    {
+      "box": {
+        "max": [
+          0.5799594515776634,
+          0.2831007580318454,
+          0.498844111995697
+        ],
+        "min": [
+          -0.0039937479264740006,
+          -0.3639807754611968,
+          -0.03250340492844582
+        ]
+      },
+      "handle": "sel:1",
+      "n_active": 1545,
+      "n_total": 1545,
+      "point_ids": "artifacts/grounding_target_1.npy",
+      "role": "target",
+      "source": "prev:1"
+    },
+    {
+      "box": {
+        "max": [
+          -1.2819254898051025,
+          -0.6019418813046813,
+          0.4922428975868225
+        ],
+        "min": [
+          -1.9545294644191864,
+          -1.2241324036933183,
+          0.020549605326652523
+        ]
+      },
+      "handle": "sel:2",
+      "n_active": 1174,
+      "n_total": 1174,
+      "point_ids": "artifacts/grounding_target_2.npy",
+      "role": "target",
+      "source": "ps:1/c:4"
+    }
+  ],
+  "limitations": "Selections cover the observed chair surfaces; some surfaces are occluded or missing from the scan.",
+  "membership_rev": 2,
+  "run_id": "sample-multi3drefer-two-red-chairs",
+  "scene_id": "scannet_neutral:scene-c60de30130",
+  "scene_rev": 0
+}

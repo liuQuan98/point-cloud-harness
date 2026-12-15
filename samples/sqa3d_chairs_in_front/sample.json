@@ -1,0 +1,14 @@
+{
+ "format": "pch-sample/1",
+ "name": "sqa3d_chairs_in_front",
+ "description": "Situated QA with the observer's own view (view.ego): count the chairs in front of the observer.",
+ "benchmark": "sqa3d",
+ "item_id": "220602022057",
+ "scene": {
+  "dataset": "ScanNet v2",
+  "scan": "scene0494_00",
+  "scene_id": "scannet_neutral:scene-ffdf1167bc",
+  "data_docs": "docs/DATA.md#scannet"
+ },
+ "notes": "Recorded episode. Run, task and scene identifiers were renamed for the release; the observations, images and model replies are as recorded. No scan data is included: the scene is loaded from your own ScanNet copy."
+}

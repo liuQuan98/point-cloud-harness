@@ -1,0 +1,14 @@
+{
+ "format": "pch-sample/1",
+ "name": "scanrefer_black_chair",
+ "description": "Grounding with a multi-step search: Mask3D candidates, two camera moves and a close inspection to find the black chair with three chairs to its left.",
+ "benchmark": "scanrefer",
+ "item_id": "scene0088_00|8|2",
+ "scene": {
+  "dataset": "ScanNet v2",
+  "scan": "scene0088_00",
+  "scene_id": "scannet_neutral:scene-1b0ce592a7",
+  "data_docs": "docs/DATA.md#scannet"
+ },
+ "notes": "Recorded episode. Run, task and scene identifiers were renamed for the release; the observations, images and model replies are as recorded. No scan data is included: the scene is loaded from your own ScanNet copy."
+}

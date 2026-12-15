@@ -1,0 +1,144 @@
+{
+ "run_id": "sample-sqa3d-chairs-in-front",
+ "model": "gpt-6-astra",
+ "protocol": "pch/1",
+ "contracts_version": "contracts/0.12",
+ "track": "T1",
+ "edit": false,
+ "tools": [
+  "answer.final",
+  "candidate.children",
+  "candidate.inspect",
+  "candidate.propose",
+  "edit.delete",
+  "edit.transform",
+  "edit.undo",
+  "measure.box",
+  "measure.distance",
+  "measure.height",
+  "relation.query",
+  "select.combine",
+  "select.from_candidates",
+  "select.grow",
+  "select.pick",
+  "select.region",
+  "select.save",
+  "select.show",
+  "view.crop",
+  "view.ego",
+  "view.orbit",
+  "view.preset",
+  "view.set"
+ ],
+ "tools_enabled": [
+  "answer.final",
+  "candidate.children",
+  "candidate.inspect",
+  "candidate.propose",
+  "measure.box",
+  "measure.distance",
+  "measure.height",
+  "relation.query",
+  "select.combine",
+  "select.from_candidates",
+  "select.grow",
+  "select.pick",
+  "select.region",
+  "select.save",
+  "select.show",
+  "view.crop",
+  "view.ego",
+  "view.orbit",
+  "view.preset",
+  "view.set"
+ ],
+ "outcome": {
+  "answer_path": "artifacts/answer.json",
+  "outcome": "answer",
+  "reason": "answer.final",
+  "state": "FINISHED"
+ },
+ "metrics": {
+  "actions": 5
+ },
+ "seeds": {
+  "engine": 0
+ },
+ "versions": {
+  "Pillow": "13.0.0",
+  "jsonschema": "4.26.0",
+  "numpy": "1.26.4",
+  "python": "3.11.17"
+ },
+ "config": {
+  "task": "Answer the question about the scene.\nUse a short noun phrase or spatial phrase, usually 1–5 words.\nUse an Arabic numeral for a count.\nDo not repeat the question.\nProvide your single best answer, without alternatives or explanation.\nDo not replace object names with view IDs or object IDs.\n\nSituation: I am leaning on the door behind me and can see the whiteboard.\nThe observer's pose (position and facing direction) is available through view.ego.\nQuestion: How many chairs are in front of me?\nAnswer:",
+  "question": "Situation: I am leaning on the door behind me and can see the whiteboard.\nHow many chairs are in front of me?",
+  "ego_pose": {
+   "position": [
+    -0.4359,
+    -0.7666,
+    0.7655
+   ],
+   "yaw_deg": 90.0408
+  },
+  "first_view": "composite_a",
+  "initial_view": {
+   "args": {
+    "preset": "top",
+    "projection": "ortho"
+   },
+   "tool": "view.preset"
+  },
+  "initial_cutaway": true,
+  "image_policy": {
+   "size": [
+    640,
+    478
+   ]
+  },
+  "max_batch": 4,
+  "max_batch_images": null,
+  "max_requests": 10,
+  "max_images": null,
+  "max_completion_tokens": 16000,
+  "reasoning_effort": "medium",
+  "keep_images": null,
+  "proposal_mask3d": "labels",
+  "stale_observation": "error",
+  "repeated_failure_ends_run": true,
+  "approval_policy": "AutoDeny",
+  "task_id": "bench-open_qa-736e60aadaea"
+ },
+ "scene": {
+  "adapter": "scannet_neutral",
+  "scene_id": "scannet_neutral:scene-ffdf1167bc",
+  "geometry_fingerprint": "c52a73e5bcb8719b4cd522096c64c7732d5b6cb60d6f5356f2ac83e129fff12a",
+  "initial_transform": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n_points": 62048
+ }
+}

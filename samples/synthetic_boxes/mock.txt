@@ -1,0 +1,8 @@
+# Scripted model replies for the synthetic sample: one reply per line, completed into pch/1 actions by the mock
+# model (pcharness.agent.ScriptPolicy). No API key, no network, no dataset download.
+#   pch run --scene synthetic:boxes3 --llm mock:samples/synthetic_boxes/mock.txt --task "Which box is the tallest? Ground it in your answer."
+candidate.propose {"scale":"components"}
+candidate.inspect {"handles":["ps:1/c:1","ps:1/c:2","ps:1/c:3"]}
+measure.height {"handle":"ps:1/c:3"}
+view.preset {"preset":"oblique","focus":"ps:1/c:3"}
+answer.final {"answer":"The green box (0.8 m tall).","grounding":[{"handle":"ps:1/c:3","role":"target"}],"confidence":0.9,"limitations":"Scripted mock replies; nothing was decided by a model."}

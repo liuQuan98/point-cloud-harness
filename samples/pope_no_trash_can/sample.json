@@ -1,0 +1,14 @@
+{
+ "format": "pch-sample/1",
+ "name": "pope_no_trash_can",
+ "description": "Object hallucination probe (3D-POPE, adversarial): the agent checks the candidates and answers no.",
+ "benchmark": "pope",
+ "item_id": "scene0314_00$adversarial_template_1$2",
+ "scene": {
+  "dataset": "ScanNet v2",
+  "scan": "scene0314_00",
+  "scene_id": "scannet_neutral:scene-87c27f0a8a",
+  "data_docs": "docs/DATA.md#scannet"
+ },
+ "notes": "Recorded episode. Run, task and scene identifiers were renamed for the release; the observations, images and model replies are as recorded. No scan data is included: the scene is loaded from your own ScanNet copy."
+}

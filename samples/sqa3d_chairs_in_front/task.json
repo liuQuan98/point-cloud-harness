@@ -1,0 +1,22 @@
+{
+ "task_id": "bench-open_qa-736e60aadaea",
+ "scene_ref": {
+  "adapter": "scannet_neutral",
+  "scene_id": "scene-ffdf1167bc",
+  "load_opts": {}
+ },
+ "prompt": "Answer the question about the scene.\nUse a short noun phrase or spatial phrase, usually 1–5 words.\nUse an Arabic numeral for a count.\nDo not repeat the question.\nProvide your single best answer, without alternatives or explanation.\nDo not replace object names with view IDs or object IDs.\n\nSituation: I am leaning on the door behind me and can see the whiteboard.\nThe observer's pose (position and facing direction) is available through view.ego.\nQuestion: How many chairs are in front of me?\nAnswer:",
+ "answer_kind": "open_qa",
+ "template_id": "situated_qa",
+ "given_object": null,
+ "ego_pose": {
+  "position": [
+   -0.4359,
+   -0.7666,
+   0.7655
+  ],
+  "yaw_deg": 90.0408
+ },
+ "choices": null,
+ "max_requests": 10
+}

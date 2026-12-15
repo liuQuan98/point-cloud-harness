@@ -1,0 +1,93 @@
+{
+  "abstain": false,
+  "action_id": "a:5",
+  "answer": "4",
+  "confidence": 0.97,
+  "grounding": [
+    {
+      "box": {
+        "max": [
+          1.0464317629613875,
+          0.660651907487452,
+          0.8444381729698182
+        ],
+        "min": [
+          -0.02592025252890595,
+          -0.2045691547038555,
+          -0.004956368263959884
+        ]
+      },
+      "handle": "sel:1",
+      "n_active": 2250,
+      "n_total": 2250,
+      "point_ids": "artifacts/grounding_target_1.npy",
+      "role": "target",
+      "source": "ps:1/c:2"
+    },
+    {
+      "box": {
+        "max": [
+          0.2570098592464922,
+          0.7135657752561568,
+          0.9352950827217102
+        ],
+        "min": [
+          -0.6821049916520119,
+          -0.1213595230228901,
+          1.9587669372558847e-05
+        ]
+      },
+      "handle": "sel:2",
+      "n_active": 2762,
+      "n_total": 2762,
+      "point_ids": "artifacts/grounding_target_2.npy",
+      "role": "target",
+      "source": "ps:1/c:3"
+    },
+    {
+      "box": {
+        "max": [
+          1.0171463368988034,
+          1.2055931305262446,
+          0.9250831381416321
+        ],
+        "min": [
+          -0.18638709721350688,
+          -0.1944304312212468,
+          2.76715493202212e-05
+        ]
+      },
+      "handle": "sel:3",
+      "n_active": 2509,
+      "n_total": 2509,
+      "point_ids": "artifacts/grounding_target_3.npy",
+      "role": "target",
+      "source": "ps:1/c:4"
+    },
+    {
+      "box": {
+        "max": [
+          1.010762842412472,
+          1.2282671172665207,
+          0.927898742351532
+        ],
+        "min": [
+          -0.678959799122095,
+          0.4506834033905863,
+          9.004594743251826e-05
+        ]
+      },
+      "handle": "sel:4",
+      "n_active": 2118,
+      "n_total": 2118,
+      "point_ids": "artifacts/grounding_target_4.npy",
+      "role": "target",
+      "source": "ps:1/c:6"
+    }
+  ],
+  "limitations": "Four distinct chairs verified across overview and highlighted views; all centroids are forward of the observer along ego forward (+Y). Masks contain some stray points.",
+  "membership_rev": 4,
+  "run_id": "sample-sqa3d-chairs-in-front",
+  "scene_id": "scannet_neutral:scene-ffdf1167bc",
+  "scene_rev": 0
+}

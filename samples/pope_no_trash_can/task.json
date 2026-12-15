@@ -1,0 +1,15 @@
+{
+ "task_id": "bench-yesno-9fdca8fcf34d",
+ "scene_ref": {
+  "adapter": "scannet_neutral",
+  "scene_id": "scene-87c27f0a8a",
+  "load_opts": {}
+ },
+ "prompt": "Determine whether the object category asked about is present\nin the scanned scene represented by the point cloud.\nDo not infer presence merely because an object would normally\noccur in this type of room.\nReturn exactly one word: Yes or No.\n\nQuestion: Are there any trash cans in the room?\nAnswer:",
+ "answer_kind": "yesno",
+ "template_id": "yesno",
+ "given_object": null,
+ "ego_pose": null,
+ "choices": null,
+ "max_requests": 10
+}

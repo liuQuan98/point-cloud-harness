@@ -1,0 +1,12 @@
+{
+  "abstain": false,
+  "action_id": "a:3",
+  "answer": "No",
+  "confidence": 0.83,
+  "grounding": [],
+  "limitations": "No trash can identified in the overview views or object proposals; occluded and unobserved areas cannot be ruled out.",
+  "membership_rev": 0,
+  "run_id": "sample-pope-no-trash-can",
+  "scene_id": "scannet_neutral:scene-87c27f0a8a",
+  "scene_rev": 0
+}

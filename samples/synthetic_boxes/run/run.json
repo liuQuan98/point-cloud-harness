@@ -1,0 +1,116 @@
+{
+  "config": {
+    "approval_policy": "AutoDeny",
+    "driver": "pcharness.agent",
+    "first_view": "composite_a",
+    "first_view_render_s": 0.533,
+    "front_end": "pch",
+    "image_policy": {
+      "size": [
+        640,
+        478
+      ]
+    },
+    "initial_cutaway": true,
+    "initial_view": {
+      "args": {
+        "preset": "top",
+        "projection": "ortho"
+      },
+      "tool": "view.preset"
+    },
+    "keep_images": 3,
+    "live": false,
+    "llm": "mock:samples/synthetic_boxes/mock.txt",
+    "mark_permutation_seed": null,
+    "max_batch": 4,
+    "max_batch_images": null,
+    "max_completion_tokens": 16000,
+    "max_images": null,
+    "max_requests": 10,
+    "mode": "run",
+    "reasoning_effort": "medium",
+    "repeated_failure_ends_run": true,
+    "scene": "synthetic:boxes3",
+    "stale_observation": "error",
+    "task": "Which box is the tallest? Ground it in your answer.",
+    "task_id": null
+  },
+  "contracts_version": "contracts/0.12",
+  "edit": false,
+  "images_evicted_provider_guard": 0,
+  "metrics": {
+    "actions": 5
+  },
+  "outcome": {
+    "answer_path": "artifacts/answer.json",
+    "outcome": "answer",
+    "reason": "answer.final",
+    "state": "FINISHED"
+  },
+  "protocol": "pch/1",
+  "run_id": "run",
+  "scene": {
+    "adapter": "synthetic",
+    "geometry_fingerprint": "6d0e9b62e45eb4b4832609e670633308a5d82c0725a21db0fa69c6caf5f703cc",
+    "n_points": 7500,
+    "scene_id": "synthetic:boxes3"
+  },
+  "seeds": {
+    "engine": 0
+  },
+  "tools": [
+    "answer.final",
+    "candidate.children",
+    "candidate.inspect",
+    "candidate.propose",
+    "edit.delete",
+    "edit.transform",
+    "edit.undo",
+    "measure.box",
+    "measure.distance",
+    "measure.height",
+    "relation.query",
+    "select.combine",
+    "select.from_candidates",
+    "select.grow",
+    "select.pick",
+    "select.region",
+    "select.save",
+    "select.show",
+    "view.crop",
+    "view.ego",
+    "view.orbit",
+    "view.preset",
+    "view.set"
+  ],
+  "tools_enabled": [
+    "answer.final",
+    "candidate.children",
+    "candidate.inspect",
+    "candidate.propose",
+    "measure.box",
+    "measure.distance",
+    "measure.height",
+    "relation.query",
+    "select.combine",
+    "select.from_candidates",
+    "select.grow",
+    "select.pick",
+    "select.region",
+    "select.save",
+    "select.show",
+    "view.crop",
+    "view.orbit",
+    "view.preset",
+    "view.set"
+  ],
+  "track": "T1",
+  "transcript_errors": 0,
+  "versions": {
+    "Pillow": "13.0.0",
+    "jsonschema": "4.26.0",
+    "numpy": "1.26.4",
+    "python": "3.11.17"
+  }
+}

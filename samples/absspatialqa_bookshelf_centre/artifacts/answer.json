@@ -1,0 +1,33 @@
+{
+  "abstain": false,
+  "action_id": "a:5",
+  "answer": "B",
+  "confidence": 0.97,
+  "grounding": [
+    {
+      "box": {
+        "max": [
+          1.4692625877199177,
+          3.6534287968745227,
+          1.9797636533203125
+        ],
+        "min": [
+          -0.23976833779382734,
+          -4.274382519867182,
+          -0.061460587936401356
+        ]
+      },
+      "handle": "sel:1",
+      "n_active": 89752,
+      "n_total": 89752,
+      "point_ids": "artifacts/grounding_target_1.npy",
+      "role": "target",
+      "source": "ps:1/c:15"
+    }
+  ],
+  "limitations": "The bookshelf mask may include adjacent points; its world centroid is approximately (0.923, -0.560, 0.971), closest to B.",
+  "membership_rev": 1,
+  "run_id": "sample-absspatialqa-bookshelf-centre",
+  "scene_id": "scannet_neutral:scene-e599a5e50c",
+  "scene_rev": 0
+}

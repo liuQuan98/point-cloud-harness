@@ -1,0 +1,20 @@
+{
+ "task_id": "bench-mc-b15dc4fdd46d",
+ "scene_ref": {
+  "adapter": "scannet_neutral",
+  "scene_id": "scene-e599a5e50c",
+  "load_opts": {}
+ },
+ "prompt": "Coordinates are in metres in the scene frame (world): z points up; x and y are horizontal.\nQuestion: The long short bookshelf would be on the right if you were sitting in a tan leather chair. What's the central coordinate of the the long short bookshelf.Please select the option closest to the long short bookshelf from the following coordinate options. Your answer can only be one of A, B, C, and D. \nA. (1.07, 1.17, 1.52)\nB. (0.95, -0.45, 1.01)\nC. (1.07, 0.88, 1.50)\nD. (-0.43, 3.23, 1.86)\nAnswer with exactly one letter: A, B, C or D.",
+ "answer_kind": "mc",
+ "template_id": "mc_coord",
+ "given_object": null,
+ "ego_pose": null,
+ "choices": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "max_requests": 10
+}

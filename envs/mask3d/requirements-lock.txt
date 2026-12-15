@@ -1,0 +1,29 @@
+# pip packages of the pcharness-mask3d env (python 3.10.22, conda-forge), as built by envs/mask3d/build.sh on
+# 2026-11-13. torch from https://download.pytorch.org/whl/cu118, torch-scatter from
+# https://data.pyg.org/whl/torch-2.0.0+cu118.html; MinkowskiEngine and pointnet2 are built from source (build.sh).
+antlr4-python3-runtime==4.9.3
+cloudpickle==3.1.2
+cmake==3.25.0
+filelock==4.1.0
+hydra-core==1.3.2
+Jinja2==3.1.6
+joblib==1.6.0
+lit==15.0.7
+MarkupSafe==3.0.3
+MinkowskiEngine==0.5.4   # source: NVIDIA/MinkowskiEngine@02fc608bea4c0549b0a7b00ca1bf15dee4a0b228
+mpmath==1.3.0
+networkx==3.4.2
+ninja==1.13.2
+numpy==1.26.4
+omegaconf==2.3.0
+pointnet2==0.0.0         # source: third_party/Mask3D/third_party/pointnet2 @ Mask3D 11bd5ff
+PyYAML==6.0.3
+scikit-learn==1.3.2
+scipy==1.11.4
+setuptools==69.5.1
+sympy==1.14.0
+threadpoolctl==3.8.0
+torch==2.0.1+cu118
+torch-scatter==2.1.1+pt20cu118
+triton==2.0.0
+typing_extensions==4.16.0

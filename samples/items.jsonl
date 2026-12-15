@@ -1,0 +1,6 @@
+{"bench": "absspatialqa", "id": "val-scene0064-59", "sample": "absspatialqa_bookshelf_centre"}
+{"bench": "multi3drefer", "id": "scene0081_00|0", "sample": "multi3drefer_two_red_chairs"}
+{"bench": "pope", "id": "scene0314_00$adversarial_template_1$2", "sample": "pope_no_trash_can"}
+{"bench": "scan2cap", "id": "scene0702_00|9", "sample": "scan2cap_bathtub"}
+{"bench": "scanrefer", "id": "scene0088_00|8|2", "sample": "scanrefer_black_chair"}
+{"bench": "sqa3d", "id": "220602022057", "sample": "sqa3d_chairs_in_front"}

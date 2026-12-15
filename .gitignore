@@ -1,0 +1,36 @@
+# credentials: API keys come from environment variables or a key file outside the repo; never commit them
+*api_key*
+*.token
+.env
+# local dataset paths (configs/data.yaml is the template)
+configs/data.local.yaml
+# data, caches, run outputs, transcripts
+/data/
+outputs/
+logs/
+*.ply
+*.pcd
+*.npz
+# the shipped samples' candidate sets and render buffers (point indices; no scan data)
+!/samples/**/*.npz
+__pycache__/
+*.pyc
+# packaging (pip install -e . / pip wheel)
+/build/
+*.egg-info/
+.pytest_cache/
+*.tar.gz
+.claude/worktrees/
+# third-party sources and model weights (Mask3D: third_party/Mask3D at a pinned commit; checkpoints under
+# outputs/models/mask3d/); fetched by envs/mask3d/fetch.sh, never committed
+/third_party/
+*.ckpt
+*.pth
+
+# screenshots or images dropped in the repo root (never commit)
+/*.png
+/*.jpg
+/*.jpeg
+
+# local assistant notes (never commit)
+/CLAUDE.md

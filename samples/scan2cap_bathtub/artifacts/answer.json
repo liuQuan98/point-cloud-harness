@@ -1,0 +1,32 @@
+{
+  "abstain": false,
+  "action_id": "a:4",
+  "answer": "This is a light-colored bathtub with raised sides and a deep basin, positioned against the bathroom wall beside and in front of a white toilet.",
+  "confidence": 0.96,
+  "grounding": [
+    {
+      "box": {
+        "max": [
+          -0.23446489255297176,
+          1.0441354248859884,
+          0.3758227454814911
+        ],
+        "min": [
+          -0.9810043459870814,
+          -0.4529182234055993,
+          -0.04502014968638867
+        ]
+      },
+      "handle": "obj:1",
+      "n_active": 5422,
+      "n_total": 5422,
+      "point_ids": "artifacts/grounding_target_1.npy",
+      "role": "target"
+    }
+  ],
+  "limitations": "The surrounding bathroom fixtures are partially occluded, so the relation is based on the visible close context.",
+  "membership_rev": 1,
+  "run_id": "sample-scan2cap-bathtub",
+  "scene_id": "scannet_neutral:scene-64a2e530ee",
+  "scene_rev": 0
+}

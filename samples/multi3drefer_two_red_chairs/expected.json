@@ -1,0 +1,24 @@
+{
+ "format": "pch-expected/1",
+ "benchmark": "multi3drefer",
+ "item_id": "scene0081_00|0",
+ "note": "Reference answer for people (GUI verdict, docs); never given to the agent.",
+ "question": "a small square-shaped red chair is positioned next to a long blue couch.",
+ "model_answer": "Two small square red chairs beside the blue couch.",
+ "reference_object_ids": [
+  1,
+  2
+ ],
+ "reference_object_name": "ottoman",
+ "n_pred_boxes": 2,
+ "n_gt": 2,
+ "verdict": {
+  "metric": "F1@0.25 / F1@0.5",
+  "value": [
+   1.0,
+   1.0
+  ],
+  "correct": true
+ },
+ "verdict_text": "F1@0.25 = 1.00, F1@0.5 = 1.00 (2 predicted, 2 reference objects)."
+}

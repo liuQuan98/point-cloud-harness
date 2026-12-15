@@ -1,0 +1,48 @@
+# Dataset roots (template). Put your real paths in configs/data.local.yaml (gitignored; same layout, merged over
+# this file key by key) or in a file named by $PCH_DATA_LOCAL. Relative paths resolve against the repository root.
+# Profile selection: --profile / $PCH_DATA_PROFILE, else the top-level "profile:" key, else "default".
+# Every loader resolves paths through pcharness.data.roots(); nothing hard-codes a dataset location.
+#
+# Example configs/data.local.yaml:
+#   profile: mine
+#   mine:
+#     scannet_scans: /data/ScanNet/scans
+#     scanqa: /data/ScanQA
+profile: default
+default:
+  # --- scenes ---------------------------------------------------------------------------------------------------
+  # ScanNet v2 raw "scans/" folder (<scan>/<scan>_vh_clean_2.ply, <scan>.txt, <scan>.aggregation.json,
+  # <scan>_vh_clean_2.0.010000.segs.json). Access: http://www.scan-net.org/ (terms of use form, download script).
+  scannet_scans: data/scannet/scans
+  # scannetv2-labels.combined.tsv from the same ScanNet download.
+  scannet_labelmap: data/scannet/scannetv2-labels.combined.tsv
+  # S3DIS and Structured3D (optional: GUI and segmentation demos), preprocessed coord.npy/color.npy rooms.
+  s3dis: data/S3DIS
+  structured3d: data/Structured3D
+
+  # --- benchmarks (pcharness/eval/bench) ------------------------------------------------------------------------
+  # ScanQA: folder with ScanQA_v1.0_val.json. https://github.com/ATR-DBI/ScanQA (docs/dataset.md)
+  scanqa: data/ScanQA
+  # SQA3D: folder with v1_balanced_{questions,sqa_annotations}_test_scannetv2.json (the sqa_task release).
+  # https://github.com/SilongYong/SQA3D (dataset section)
+  sqa3d_original: data/SQA3D/sqa_task/balanced
+  # Real-3DQA: dataset root containing data/test/debiased_test.jsonl.
+  # https://huggingface.co/datasets/Oliver-Ma/Real-3DQA
+  real3dqa: data/Real-3DQA
+  # ScanReQA: folder with Rel_SpatialQA.json and Abs_SpatialQA.json.
+  # https://huggingface.co/datasets/EmbodiedCity/ScanReQA/tree/main/datasets
+  scanreqa: data/ScanReQA
+  # 3D-POPE (from 3D-GRAND): scannet_scannet200.zip, or a folder holding it or its extracted *_template_1.json.
+  # https://3d-grand.github.io/ (data: https://huggingface.co/datasets/sled-umich/3D-GRAND, gated)
+  pope3d: data/3D-POPE/scannet_scannet200.zip
+  # MSQA pure-text release: folder with situated_qa_test_pure_txt.json. https://msr3d.github.io/
+  # (code and data links: https://github.com/MSR3D/MSR3D)
+  msqa: data/MSQA
+  # ScanRefer: folder with ScanRefer_filtered_val.json. https://github.com/daveredrum/ScanRefer (request form)
+  scanrefer: data/ScanRefer
+  # Multi3DRefer: folder with multi3drefer_val.json. https://github.com/3dlg-hcvc/M3DRef-CLIP (dataset section)
+  multi3drefer: data/Multi3DRefer
+  # Scan2Cap with Mask3D proposals (3D-LLaVA evaluation data, densecap_scanrefer/): folder with
+  # scan2cap_mask3d_val.json, scan2cap_val_corpus.json and mask3d_inst_seg/<scan>.pt.
+  # https://github.com/djiajunustc/3D-LLaVA (data preparation: eval_info/densecap_scanrefer)
+  scan2cap_mask3d: data/3D-LLaVA/eval_info/densecap_scanrefer

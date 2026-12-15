@@ -1,0 +1,129 @@
+# LLM routes: OpenAI-compatible chat-completions services the harness can talk to.
+#
+# Select one with   --llm ROUTE   or   --llm ROUTE:MODEL   (the model after the first ':' overrides `model`; model
+# names may contain ':', '/', '.'). `mock:FILE` and `replay:RUN_DIR` are offline and never use a route. There is no
+# default route: live commands need an explicit --llm. Use another file with PCH_LLM_CONFIG=/path/to/llm.yaml.
+#
+# Route keys (all optional except base_url; string values may use ${VAR} or ${VAR:-default}):
+#   base_url                 service root; "{model}" is replaced by the model (deployment-style URLs)
+#   model                    default model; null = pass it as --llm ROUTE:MODEL
+#   api_key_env              environment variable holding the API key
+#   api_key_file             file holding the key (used when api_key_env is unset; else PCH_API_KEY_FILE)
+#   api_key_required         false for local servers that run without a key (default true)
+#   auth_header, auth_scheme how the key is sent (default "Authorization: Bearer <key>"; scheme null = bare key)
+#   headers, query           extra request headers / URL query parameters
+#   max_output_tokens_param  max_completion_tokens | max_tokens
+#   send_reasoning_effort    send the `reasoning_effort` field (--effort); false for services/models that reject it
+#   image_detail             `detail` on image parts (low|high|auto); null = not sent
+#   timeout_s                read timeout per request, seconds
+#   max_concurrency          per-route cap on in-flight requests (the global cap is budget.max_concurrency)
+#   transient_400_markers    substrings of an HTTP 400 body that mean "transient, retry" (default: none)
+#
+# Keys are never written to logs, ledgers, caches or run directories.
+
+openai:
+  base_url: https://api.openai.com/v1
+  model: null                      # --llm openai:<model>
+  api_key_env: OPENAI_API_KEY
+  max_output_tokens_param: max_completion_tokens
+  send_reasoning_effort: true      # set false for models without reasoning_effort support
+  image_detail: high
+  timeout_s: 600
+
+azure:                             # Azure OpenAI, deployment URL; --llm azure:<deployment>
+  base_url: ${AZURE_OPENAI_ENDPOINT}/openai/deployments/{model}
+  model: ${AZURE_OPENAI_DEPLOYMENT:-}
+  query:
+    api-version: ${OPENAI_API_VERSION:-2024-10-21}
+  auth_header: api-key
+  auth_scheme: null
+  api_key_env: AZURE_OPENAI_API_KEY
+  max_output_tokens_param: max_completion_tokens
+  send_reasoning_effort: false     # reasoning deployments on recent api-versions take it; enable for those
+  image_detail: high
+  timeout_s: 600
+
+openrouter:
+  base_url: https://openrouter.ai/api/v1
+  model: null                      # --llm openrouter:<vendor>/<model>
+  api_key_env: OPENROUTER_API_KEY
+  max_output_tokens_param: max_tokens
+  send_reasoning_effort: false
+  image_detail: high
+  timeout_s: 600
+  # headers: {HTTP-Referer: "https://example.org", X-Title: "my-app"}   # optional app attribution
+
+gemini:                            # Google's OpenAI-compatible endpoint
+  base_url: https://generativelanguage.googleapis.com/v1beta/openai
+  model: null
+  api_key_env: GEMINI_API_KEY
+  max_output_tokens_param: max_tokens
+  send_reasoning_effort: true      # minimal|low|medium|high (model dependent)
+  image_detail: null
+  timeout_s: 600
+
+anthropic:                         # Anthropic's OpenAI SDK compatibility endpoint
+  base_url: https://api.anthropic.com/v1
+  model: null
+  api_key_env: ANTHROPIC_API_KEY
+  max_output_tokens_param: max_completion_tokens
+  send_reasoning_effort: false     # ignored by this endpoint
+  image_detail: null               # ignored by this endpoint
+  timeout_s: 600
+
+vllm:                              # local vLLM server (vllm serve <model> [--api-key ...])
+  base_url: ${VLLM_BASE_URL:-http://localhost:8000/v1}
+  model: null                      # the served model name
+  api_key_env: VLLM_API_KEY
+  api_key_required: false
+  max_output_tokens_param: max_tokens
+  send_reasoning_effort: false
+  image_detail: null               # not supported by vLLM
+  timeout_s: 1200
+
+ollama:                            # local Ollama server
+  base_url: ${OLLAMA_BASE_URL:-http://localhost:11434/v1}
+  model: null                      # --llm ollama:<model>:<tag>
+  api_key_env: OLLAMA_API_KEY
+  api_key_required: false
+  max_output_tokens_param: max_tokens
+  send_reasoning_effort: false
+  image_detail: null
+  timeout_s: 1200
+
+lmstudio:                          # local LM Studio server
+  base_url: ${LMSTUDIO_BASE_URL:-http://localhost:1234/v1}
+  model: null
+  api_key_env: LMSTUDIO_API_KEY
+  api_key_required: false
+  max_output_tokens_param: max_tokens
+  send_reasoning_effort: false
+  image_detail: null
+  timeout_s: 1200
+
+custom:                            # any other OpenAI-compatible service, configured from environment variables
+  base_url: ${PCH_BASE_URL}
+  model: ${PCH_MODEL:-}
+  api_key_env: PCH_API_KEY
+  api_key_required: ${PCH_API_KEY_REQUIRED:-true}
+  max_output_tokens_param: ${PCH_MAX_TOKENS_PARAM:-max_completion_tokens}
+  send_reasoning_effort: ${PCH_SEND_REASONING_EFFORT:-false}
+  image_detail: ${PCH_IMAGE_DETAIL:-}
+  timeout_s: 600
+
+budget:
+  # Spending guards, checked before every request against a persistent ledger (outputs/llm_ledger.jsonl). Every
+  # attempt counts, retries included; cache hits do not. Raise them as you see fit.
+  max_calls_per_session: 200       # per session (one pch run/chat/gui invocation)
+  max_calls_per_day: 1000          # per local calendar day, all sessions together
+  max_concurrency: 4               # in-flight requests across all processes (a route's max_concurrency caps further)
+  # The eval runners take an approved call cap instead (--confirm-calls N): that invocation may send at most N
+  # attempts, has no day limit, and is not counted toward the day limit above.
+  #
+  # Named session/day overrides for the eval runner (--budget-profile NAME), each usable only by experiments whose
+  # name starts with its exp_prefix:
+  profiles: {}
+  #   big_run:
+  #     exp_prefix: "big-"
+  #     max_calls_per_session: 2000
+  #     max_calls_per_day: 3000

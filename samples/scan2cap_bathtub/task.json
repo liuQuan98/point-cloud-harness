@@ -1,0 +1,17 @@
+{
+ "task_id": "bench-caption-2b6206dca950",
+ "scene_ref": {
+  "adapter": "scannet_neutral",
+  "scene_id": "scene-64a2e530ee",
+  "load_opts": {}
+ },
+ "prompt": "Example descriptions of other objects, written by annotators of this dataset for other scenes (they show the expected style only):\n- this is a light brown nightstand, with a lamp on top that is comprised of three rings mounted on a black stand.  this nightstand sits against a wall, between two beds that each have white sheets and a brown cover.\n- it is a white desk. the white desk is sitting in front of the wall.\n- the chair is pulled slightly away from the table. there is another chair to the right of the chair. there is a tablet, keyboard and a container on the table where the chair is.\n- there is a black door. placed between another two doors.\n- this small plastic trash bin is actually a bucket. it is under the desk near the printer.\n\nDescribe the given object (outlined in cyan in the views) in one sentence, as in a dense-captioning dataset: its appearance and its position relative to nearby objects.\nAnswer:",
+ "answer_kind": "caption",
+ "template_id": "caption",
+ "given_object": {
+  "proposal_id": 9
+ },
+ "ego_pose": null,
+ "choices": null,
+ "max_requests": 10
+}

@@ -1,0 +1,22 @@
+{
+ "format": "pch-expected/1",
+ "benchmark": "scan2cap",
+ "item_id": "scene0702_00|9",
+ "note": "Reference answer for people (GUI verdict, docs); never given to the agent.",
+ "question": "Describe this object.",
+ "model_answer": "This is a light-colored bathtub with raised sides and a deep basin, positioned against the bathroom wall beside and in front of a white toilet.",
+ "reference_captions": [
+  "The white bath tub against the wall. It is to the left of the toilet.",
+  "The highlighted object is the bathtub. It is an ivory color. The faucet is made of metal. It also has a shower curtain on one side, and a metal grab bar on the wall on the wall side.",
+  "The bathtub is white. It is to the left of the toilet.",
+  "The white bathtub is behind the white toilet. There is a shower curtain hanging on the right side.",
+  "There is a bathtub against the wall. It is on the left side of the toilet."
+ ],
+ "verdict": {
+  "metric": "CIDEr@0.5 (corpus metric; no per-item verdict)",
+  "proposal_iou": 0.991,
+  "counts_at_0.5": true,
+  "correct": null
+ },
+ "verdict_text": "Captioning is scored with corpus CIDEr; this object's proposal overlaps the annotated object with IoU 0.99, so the caption counts at IoU 0.5."
+}

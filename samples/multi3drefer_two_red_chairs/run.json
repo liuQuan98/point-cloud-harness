@@ -1,0 +1,135 @@
+{
+ "run_id": "sample-multi3drefer-two-red-chairs",
+ "model": "gpt-6-astra",
+ "protocol": "pch/1",
+ "contracts_version": "contracts/0.12",
+ "track": "T1",
+ "edit": false,
+ "tools": [
+  "answer.final",
+  "candidate.children",
+  "candidate.inspect",
+  "candidate.propose",
+  "edit.delete",
+  "edit.transform",
+  "edit.undo",
+  "measure.box",
+  "measure.distance",
+  "measure.height",
+  "relation.query",
+  "select.combine",
+  "select.from_candidates",
+  "select.grow",
+  "select.pick",
+  "select.region",
+  "select.save",
+  "select.show",
+  "view.crop",
+  "view.ego",
+  "view.orbit",
+  "view.preset",
+  "view.set"
+ ],
+ "tools_enabled": [
+  "answer.final",
+  "candidate.children",
+  "candidate.inspect",
+  "candidate.propose",
+  "measure.box",
+  "measure.distance",
+  "measure.height",
+  "relation.query",
+  "select.combine",
+  "select.from_candidates",
+  "select.grow",
+  "select.pick",
+  "select.region",
+  "select.save",
+  "select.show",
+  "view.crop",
+  "view.orbit",
+  "view.preset",
+  "view.set"
+ ],
+ "outcome": {
+  "answer_path": "artifacts/answer.json",
+  "outcome": "answer",
+  "reason": "answer.final",
+  "state": "FINISHED"
+ },
+ "metrics": {
+  "actions": 7
+ },
+ "seeds": {
+  "engine": 0
+ },
+ "versions": {
+  "Pillow": "13.0.0",
+  "jsonschema": "4.26.0",
+  "numpy": "1.26.4",
+  "python": "3.11.17"
+ },
+ "config": {
+  "task": "Find every object that the description refers to: it may be zero, one or several objects.\nGround every point of the described object (all of them if several) in answer.final with role \"target\"; ground nothing if no object matches.\nGive a short answer text (e.g. the object's name); only the grounding is scored.\n\nDescription: a small square-shaped red chair is positioned next to a long blue couch.\nAnswer:",
+  "question": "a small square-shaped red chair is positioned next to a long blue couch.",
+  "first_view": "composite_a",
+  "initial_view": {
+   "args": {
+    "preset": "top",
+    "projection": "ortho"
+   },
+   "tool": "view.preset"
+  },
+  "initial_cutaway": true,
+  "image_policy": {
+   "size": [
+    640,
+    478
+   ]
+  },
+  "max_batch": 4,
+  "max_batch_images": null,
+  "max_requests": 10,
+  "max_images": null,
+  "max_completion_tokens": 16000,
+  "reasoning_effort": "medium",
+  "keep_images": null,
+  "proposal_mask3d": "labels",
+  "stale_observation": "error",
+  "repeated_failure_ends_run": true,
+  "approval_policy": "AutoDeny",
+  "task_id": "bench-refer-e63884357fb6"
+ },
+ "scene": {
+  "adapter": "scannet_neutral",
+  "scene_id": "scannet_neutral:scene-c60de30130",
+  "geometry_fingerprint": "e4a9b071ad239b859c0060fb1fa12a7f73e99ce37df6cc61953f430bc1770fb2",
+  "initial_transform": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n_points": 51381
+ }
+}

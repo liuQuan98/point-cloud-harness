@@ -1,0 +1,17 @@
+{
+ "format": "pch-expected/1",
+ "benchmark": "pope",
+ "item_id": "scene0314_00$adversarial_template_1$2",
+ "note": "Reference answer for people (GUI verdict, docs); never given to the agent.",
+ "question": "Are there any trash cans in the room?",
+ "model_answer": "No",
+ "reference_answers": [
+  "no"
+ ],
+ "verdict": {
+  "metric": "accuracy",
+  "value": 1,
+  "correct": true
+ },
+ "verdict_text": "Correct (accuracy); reference answer: no."
+}

@@ -1,0 +1,17 @@
+{
+ "format": "pch-expected/1",
+ "benchmark": "sqa3d",
+ "item_id": "220602022057",
+ "note": "Reference answer for people (GUI verdict, docs); never given to the agent.",
+ "question": "Situation: I am leaning on the door behind me and can see the whiteboard.\nHow many chairs are in front of me?",
+ "model_answer": "4",
+ "reference_answers": [
+  "four"
+ ],
+ "verdict": {
+  "metric": "EM@1",
+  "value": 1,
+  "correct": true
+ },
+ "verdict_text": "Correct (EM@1); reference answer: four."
+}

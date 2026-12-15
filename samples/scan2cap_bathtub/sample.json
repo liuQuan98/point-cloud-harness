@@ -1,0 +1,14 @@
+{
+ "format": "pch-sample/1",
+ "name": "scan2cap_bathtub",
+ "description": "Dense captioning of a given object: inspect it, look from two more angles, describe it.",
+ "benchmark": "scan2cap",
+ "item_id": "scene0702_00|9",
+ "scene": {
+  "dataset": "ScanNet v2",
+  "scan": "scene0702_00",
+  "scene_id": "scannet_neutral:scene-64a2e530ee",
+  "data_docs": "docs/DATA.md#scannet"
+ },
+ "notes": "Recorded episode. Run, task and scene identifiers were renamed for the release; the observations, images and model replies are as recorded. No scan data is included: the scene is loaded from your own ScanNet copy."
+}

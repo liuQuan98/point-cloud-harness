@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pcharness"
+version = "0.1.0"
+description = "A vision-language model works on a 3D point cloud through renders and validated pch/1 JSON actions"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Quan Liu" }]
+requires-python = ">=3.11"
+keywords = ["point cloud", "3D", "vision-language model", "agent", "ScanNet", "benchmark", "Open3D"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: Microsoft :: Windows",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+# The minimal core; the full pinned environment is requirements.txt (docs/INSTALL.md).
+# Not required for running from a checkout: tests use pytest.ini `pythonpath = .`.
+dependencies = [
+    "numpy>=1.26,<2",
+    "jsonschema>=4.17",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+# Caption metrics of the benchmark grader (BLEU, METEOR, ROUGE-L, CIDEr). METEOR and the PTB tokenizer need Java.
+eval = ["pycocoevalcap==1.2"]
+
+[project.scripts]
+pch = "pcharness.cli.main:main"
+
+[tool.setuptools.packages.find]
+include = ["pcharness*"]
+
+[tool.setuptools.package-data]
+"pcharness.agent" = ["prompt_templates/*.md"]
+"pcharness.eval.bench" = ["fixes/*.json", "meta/*.txt", "subsets/*.json"]

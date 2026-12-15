@@ -1,0 +1,15 @@
+{
+ "task_id": "bench-refer-e63884357fb6",
+ "scene_ref": {
+  "adapter": "scannet_neutral",
+  "scene_id": "scene-c60de30130",
+  "load_opts": {}
+ },
+ "prompt": "Find every object that the description refers to: it may be zero, one or several objects.\nGround every point of the described object (all of them if several) in answer.final with role \"target\"; ground nothing if no object matches.\nGive a short answer text (e.g. the object's name); only the grounding is scored.\n\nDescription: a small square-shaped red chair is positioned next to a long blue couch.\nAnswer:",
+ "answer_kind": "refer",
+ "template_id": "refer",
+ "given_object": null,
+ "ego_pose": null,
+ "choices": null,
+ "max_requests": 10
+}

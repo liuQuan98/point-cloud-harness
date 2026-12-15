@@ -1,0 +1,14 @@
+{
+ "format": "pch-sample/1",
+ "name": "multi3drefer_two_red_chairs",
+ "description": "Multi-object grounding: both small red chairs next to the blue couch, each grounded separately.",
+ "benchmark": "multi3drefer",
+ "item_id": "scene0081_00|0",
+ "scene": {
+  "dataset": "ScanNet v2",
+  "scan": "scene0081_00",
+  "scene_id": "scannet_neutral:scene-c60de30130",
+  "data_docs": "docs/DATA.md#scannet"
+ },
+ "notes": "Recorded episode. Run, task and scene identifiers were renamed for the release; the observations, images and model replies are as recorded. No scan data is included: the scene is loaded from your own ScanNet copy."
+}

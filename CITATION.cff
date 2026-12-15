@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "point-cloud-harness: an agentic harness for vision-language models on 3D point clouds"
+abstract: >-
+  A harness that lets a vision-language model work on a 3D point cloud through rendered views and validated JSON
+  actions, with an Open3D GUI and a CLI over one engine, replayable logs, and an evaluator for ten ScanNet benchmarks.
+authors:
+  - family-names: Liu
+    given-names: Quan
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/liuQuan98/point-cloud-harness"
+keywords:
+  - point cloud
+  - vision-language model
+  - agent
+  - 3D grounding
+  - 3D question answering
+  - ScanNet

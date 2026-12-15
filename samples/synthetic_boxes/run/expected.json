@@ -1,0 +1,10 @@
+{
+ "format": "pch-expected/1",
+ "note": "Reference answer for people (GUI verdict, docs); never given to the agent.",
+ "question": "Which box is the tallest? Ground it in your answer.",
+ "model_answer": "The green box (0.8 m tall).",
+ "reference_answers": ["the green box"],
+ "reference_points": "point ids 4500-5999 (the green 0.6 x 0.4 x 0.8 m box)",
+ "verdict": {"metric": "point IoU of the grounding", "value": 0.983, "correct": true},
+ "verdict_text": "Correct: the green box (0.8 m) is the tallest; the grounded points cover it with point IoU 0.98."
+}

@@ -1,0 +1,33 @@
+{
+  "abstain": false,
+  "action_id": "a:7",
+  "answer": "The black chair at the right end of the row of four near the wall.",
+  "confidence": 0.8,
+  "grounding": [
+    {
+      "box": {
+        "max": [
+          -0.02009672647750449,
+          2.479021720322728,
+          0.9429906465415955
+        ],
+        "min": [
+          -0.931879040323258,
+          1.7481701504545213,
+          0.003014926642656325
+        ]
+      },
+      "handle": "sel:1",
+      "n_active": 2296,
+      "n_total": 2296,
+      "point_ids": "artifacts/grounding_target_1.npy",
+      "role": "target",
+      "source": "ps:1/c:6"
+    }
+  ],
+  "limitations": "Left is interpreted from the view facing the row; incomplete scan surfaces limit certainty.",
+  "membership_rev": 1,
+  "run_id": "sample-scanrefer-black-chair",
+  "scene_id": "scannet_neutral:scene-1b0ce592a7",
+  "scene_rev": 0
+}

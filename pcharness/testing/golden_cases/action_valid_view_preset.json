@@ -1,0 +1,30 @@
+{
+  "name": "action_valid_view_preset",
+  "kind": "action",
+  "description": "Valid view.preset: the action envelope example, verbatim.",
+  "source": "action envelope",
+  "raw": "{\"protocol\":\"pch/1\",\"action_id\":\"a:1\",\"observation_id\":\"o:0\",\"tool\":\"view.preset\",\"args\":{\"preset\":\"top\",\"projection\":\"ortho\"}}",
+  "context": {
+    "track": "T0",
+    "edit": false,
+    "scene_rev": 0,
+    "latest_observation": "o:0",
+    "renders": {},
+    "proposal_sets": {},
+    "handles": [],
+    "previews": {}
+  },
+  "expect": {
+    "ok": true,
+    "envelope": {
+      "protocol": "pch/1",
+      "action_id": "a:1",
+      "observation_id": "o:0",
+      "tool": "view.preset",
+      "args": {
+        "preset": "top",
+        "projection": "ortho"
+      }
+    }
+  }
+}

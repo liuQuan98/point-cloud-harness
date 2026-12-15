@@ -1,0 +1,135 @@
+{
+ "run_id": "sample-absspatialqa-bookshelf-centre",
+ "model": "gpt-6-astra",
+ "protocol": "pch/1",
+ "contracts_version": "contracts/0.12",
+ "track": "T1",
+ "edit": false,
+ "tools": [
+  "answer.final",
+  "candidate.children",
+  "candidate.inspect",
+  "candidate.propose",
+  "edit.delete",
+  "edit.transform",
+  "edit.undo",
+  "measure.box",
+  "measure.distance",
+  "measure.height",
+  "relation.query",
+  "select.combine",
+  "select.from_candidates",
+  "select.grow",
+  "select.pick",
+  "select.region",
+  "select.save",
+  "select.show",
+  "view.crop",
+  "view.ego",
+  "view.orbit",
+  "view.preset",
+  "view.set"
+ ],
+ "tools_enabled": [
+  "answer.final",
+  "candidate.children",
+  "candidate.inspect",
+  "candidate.propose",
+  "measure.box",
+  "measure.distance",
+  "measure.height",
+  "relation.query",
+  "select.combine",
+  "select.from_candidates",
+  "select.grow",
+  "select.pick",
+  "select.region",
+  "select.save",
+  "select.show",
+  "view.crop",
+  "view.orbit",
+  "view.preset",
+  "view.set"
+ ],
+ "outcome": {
+  "answer_path": "artifacts/answer.json",
+  "outcome": "answer",
+  "reason": "answer.final",
+  "state": "FINISHED"
+ },
+ "metrics": {
+  "actions": 5
+ },
+ "seeds": {
+  "engine": 0
+ },
+ "versions": {
+  "Pillow": "13.0.0",
+  "jsonschema": "4.26.0",
+  "numpy": "1.26.4",
+  "python": "3.11.17"
+ },
+ "config": {
+  "task": "Coordinates are in metres in the scene frame (world): z points up; x and y are horizontal.\nQuestion: The long short bookshelf would be on the right if you were sitting in a tan leather chair. What's the central coordinate of the the long short bookshelf.Please select the option closest to the long short bookshelf from the following coordinate options. Your answer can only be one of A, B, C, and D. \nA. (1.07, 1.17, 1.52)\nB. (0.95, -0.45, 1.01)\nC. (1.07, 0.88, 1.50)\nD. (-0.43, 3.23, 1.86)\nAnswer with exactly one letter: A, B, C or D.",
+  "question": "The long short bookshelf would be on the right if you were sitting in a tan leather chair. What's the central coordinate of the the long short bookshelf.Please select the option closest to the long short bookshelf from the following coordinate options. Your answer can only be one of A, B, C, and D. \nA. (1.07, 1.17, 1.52)\nB. (0.95, -0.45, 1.01)\nC. (1.07, 0.88, 1.50)\nD. (-0.43, 3.23, 1.86)",
+  "first_view": "composite_a",
+  "initial_view": {
+   "args": {
+    "preset": "top",
+    "projection": "ortho"
+   },
+   "tool": "view.preset"
+  },
+  "initial_cutaway": true,
+  "image_policy": {
+   "size": [
+    640,
+    478
+   ]
+  },
+  "max_batch": 4,
+  "max_batch_images": null,
+  "max_requests": 10,
+  "max_images": null,
+  "max_completion_tokens": 16000,
+  "reasoning_effort": "medium",
+  "keep_images": null,
+  "proposal_mask3d": "labels",
+  "stale_observation": "error",
+  "repeated_failure_ends_run": true,
+  "approval_policy": "AutoDeny",
+  "task_id": "bench-mc-b15dc4fdd46d"
+ },
+ "scene": {
+  "adapter": "scannet_neutral",
+  "scene_id": "scannet_neutral:scene-e599a5e50c",
+  "geometry_fingerprint": "318b094a9251945b0e8aab25c1e1e8a446d2e1778f55dac0455952639d65c5d0",
+  "initial_transform": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n_points": 230672
+ }
+}

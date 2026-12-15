@@ -1,0 +1,12 @@
+{
+ "format": "pch-sample/1",
+ "name": "synthetic_boxes",
+ "description": "Runs with zero downloads: three boxes on a floor (synthetic:boxes3), a scripted mock model (mock.txt) and the recorded run (run/).",
+ "scene": {"dataset": "synthetic (built in)", "scene_id": "synthetic:boxes3"},
+ "commands": {
+  "run": "pch run --scene synthetic:boxes3 --llm mock:samples/synthetic_boxes/mock.txt --task \"Which box is the tallest? Ground it in your answer.\"",
+  "replay": "pch replay samples/synthetic_boxes/run",
+  "gui": "pch gui --replay samples/synthetic_boxes/run"
+ },
+ "notes": "The model is a script: the replies in mock.txt are fixed, so this sample shows the harness (tools, renders, the run log), not a model's reasoning."
+}
